@@ -1,0 +1,23 @@
+[
+  {
+    "id": "d29b177d",
+    "name": "Fshaaaa-lanzarPoderFuego.MP3",
+    "size": 26381,
+    "crc32": "bea29203",
+    "url": "/api/audios/d29b177d/file"
+  },
+  {
+    "id": "bdf80314",
+    "name": "audiowin.mp3",
+    "size": 181322,
+    "crc32": "4efef5f9",
+    "url": "/api/audios/bdf80314/file"
+  },
+  {
+    "id": "c07b84d5",
+    "name": "burbujasal.mp3",
+    "size": 119808,
+    "crc32": "cdc582aa",
+    "url": "/api/audios/c07b84d5/file"
+  }
+]
